@@ -1,5 +1,3 @@
-[terminalis.dev](https://terminalis.dev)
-
 **[emersio](https://github.com/emersio)**: open-source, local-first apps
 
 - [Apix](https://github.com/emersio/apix): an image editor with layers, filters and on-device AI.
